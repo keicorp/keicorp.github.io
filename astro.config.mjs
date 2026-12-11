@@ -15,6 +15,7 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'product-guides' } }],
 				},
 			],
+			lastUpdated: true,
 		}),
 	],
 });

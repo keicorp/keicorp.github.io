@@ -1,16 +1,14 @@
 ---
 title: Keifilters Pack #01
 description: KEI's first filter offering, this is the documentation and details.
+lastUpdated: 2026-12-11T03:36:33.956Z
 ---
 
 
-| Release Date | December 13th, 2026 |
-| --- | --- |
+| Release Date | December 11th, 2026 (SLT)|
 | Current Version | 1.0.0 |
 | Price | 150 L$ IW / 200 L$ MP |
-| Contents | 1x Auto Installer
-1x Help Notecard
-1x Budget Add Gesture |
+| Contents | 1x Auto Installer<br>1x Help Notecard<br>1x Budget Add Gesture |
 
 ## Installing
 
@@ -51,13 +49,13 @@ As for reading the instructions: anything inside < > below is a blank for you to
 
 A simple filter that turns text from:
 
-```jsx
+```
 I am good in my faculties.
 ```
 
 to:
 
-```jsx
+```
 This unit is good in its faculties.
 ```
 
@@ -96,13 +94,13 @@ third is a layer 0 (semantic) filter. When used in a vox chain, it will be appli
 
 A simple filter that stops you from using long words. Pick a number of letters, and any word longer than that gets replaced with `[ERROR]`. A word of exactly that many letters is fine.
 
-```jsx
+```
 I am extremely happy to help.
 ```
 
 with a limit of 6 becomes:
 
-```jsx
+```
 I am [ERROR] happy to help.
 ```
 
@@ -135,19 +133,19 @@ limit is a layer 1 (linguistic) filter. It will be applied to the text after lay
 
 A filter that makes sure you say a particular word. If your message does not contain at least one word from your list, it is replaced with an error telling you what was missing. Say you require "yes" and "thank you":
 
-```jsx
+```
 Yes, thank you for asking.
 ```
 
 goes through untouched, but:
 
-```jsx
+```
 Hello there.
 ```
 
 becomes:
 
-```jsx
+```
 ERROR: missing required word of yes, thank you
 ```
 
@@ -180,13 +178,13 @@ A filter that gives you only so many words to speak. Every word you say costs on
 
 Say you have 5 words left and you say:
 
-```jsx
+```
 Hello there, how are you today?
 ```
 
 only this goes out:
 
-```jsx
+```
 Hello there, how are you
 ```
 
