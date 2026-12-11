@@ -1,10 +1,11 @@
 ---
 title: Keifilters Pack #01
 description: KEI's first filter offering, this is the documentation and details.
-lastUpdated: 2026-12-11T03:36:33.956Z
+lastUpdated: 2026-12-11
 ---
 
-
+| Category | Detail |
+| --- | --- |
 | Release Date | December 11th, 2026 (SLT)|
 | Current Version | 1.0.0 |
 | Price | 150 L$ IW / 200 L$ MP |
